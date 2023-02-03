@@ -1,1 +1,1 @@
-ㅇㅇㅇ
+[기능명세서](https://docs.google.com/spreadsheets/d/1_uvQ2LwsXF32Y3A0bit6psGu6iAjXqGd02QnmTark74/edit?usp=sharing)
