@@ -1,4 +1,4 @@
-# 👓 Welcome to the TwoCircle wiki! 👓
+# Welcome to the TwoCircle wiki!
 
 ## 🖥️ commit 방식
 1. TwoCircle repositories fork
