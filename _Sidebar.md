@@ -1,4 +1,6 @@
 # 👓HOME
  - [COMMIT방식](https://github.com/TwoCircle-Team5/TwoCircle/wiki#%EF%B8%8F-commit-%EB%B0%A9%EC%8B%9D)
 
-## 📄PAGES
+## 📄Documents
+
+## Planning
