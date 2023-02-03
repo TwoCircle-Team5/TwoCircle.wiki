@@ -1,1 +1,0 @@
-[문서 히스토리](https://docs.google.com/spreadsheets/d/13iQ-K_Hg3PMZyn69OqSuog85WQmkehFWpNNiqohfk38/edit?usp=sharing)
