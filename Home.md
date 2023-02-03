@@ -4,8 +4,11 @@
 1. TwoCircle repositories fork
 2. TwoCircle repositories lssues에 본인이 할 작업 내용 작성
 3. 작업 완료 후 개인 repositories에 본인의 코드 upload
-4. 개인 repositories -> TwoCircle repositories(develop)으로 pull request
-5. github관리자가 코드 검토 후 merge
+4. PR하기 전에 개인 저장소에서 git fetch upstream & git merge upstream/develop 하여 업데이트
+5. 충돌 발생 시 수정 후 push 할 것! 없다면 그대로 push
+6. TwoCircle repositories(develop)으로 PR (❗main으로 PR하지 않도록 조심!!)
+7. github관리자가 코드 검토 후 merge
+
 
 ## 페이지 구성
  - [작업기록](https://github.com/TwoCircle-Team5/TwoCircle/wiki/%EC%9E%91%EC%97%85%EA%B8%B0%EB%A1%9D)
