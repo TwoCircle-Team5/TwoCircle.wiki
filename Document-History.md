@@ -1,5 +1,1 @@
-|버전|작성자|내용|날짜|
-|---|---|---|--|
-|테스트1|테스트2|테스트3|
-|테스트1|테스트2|테스트3|
-|테스트1|테스트2|테스트3|
+[문서 히스토라](https://docs.google.com/spreadsheets/d/13iQ-K_Hg3PMZyn69OqSuog85WQmkehFWpNNiqohfk38/edit?usp=sharing)
