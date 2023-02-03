@@ -1,4 +1,4 @@
-# 👓HOME
+# 👓[HOME](https://github.com/TwoCircle-Team5/TwoCircle/wiki)
 
 ## 📄Documents
  - [회의록](https://github.com/TwoCircle-Team5/TwoCircle/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
