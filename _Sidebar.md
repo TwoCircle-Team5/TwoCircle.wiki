@@ -6,7 +6,7 @@
  - [작업기록](https://github.com/TwoCircle-Team5/TwoCircle/wiki/%EC%9E%91%EC%97%85%EA%B8%B0%EB%A1%9D)
  - [Link](https://github.com/TwoCircle-Team5/TwoCircle/wiki/Link)
 
-## Planning
+## 📝Project Proposal
  - [Document-History](https://github.com/TwoCircle-Team5/TwoCircle/wiki/Document-History)
  - [Task-Flow](https://github.com/TwoCircle-Team5/TwoCircle/wiki/Task-Flow)
  - [WireFrame](https://github.com/TwoCircle-Team5/TwoCircle/wiki/WireFrame)
