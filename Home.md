@@ -1,10 +1,11 @@
 # Welcome to the TwoCircle wiki!
+
 ## commit 방식
 1. TwoCircle repositories fork
-2.
-2. 개인 repositories에 본인의 코드 upload
-3. 개인 repositories -> TwoCircle repositories(develop)으로 pull reaquest
-
+2. TwoCircle repositories lssues에 본인이 할 작업 내용 작성
+3. 작업 완료 후 개인 repositories에 본인의 코드 upload
+4. 개인 repositories -> TwoCircle repositories(develop)으로 pull request
+5. github관리자가 코드 검토 후 merge
 
 ## 페이지 구성
  - [작업기록](https://github.com/TwoCircle-Team5/TwoCircle/wiki/%EC%9E%91%EC%97%85%EA%B8%B0%EB%A1%9D)
