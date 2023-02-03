@@ -4,3 +4,4 @@
 ## 📄Documents
 
 ## Planning
+ - [Document-History](https://github.com/TwoCircle-Team5/TwoCircle/wiki/Document-History)
