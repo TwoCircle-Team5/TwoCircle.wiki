@@ -7,3 +7,4 @@
  - [Document-History](https://github.com/TwoCircle-Team5/TwoCircle/wiki/Document-History)
  - [Task-Flow](https://github.com/TwoCircle-Team5/TwoCircle/wiki/Task-Flow)
  - [WireFrame](https://github.com/TwoCircle-Team5/TwoCircle/wiki/WireFrame)
+ - [Functional-Specification](https://github.com/TwoCircle-Team5/TwoCircle/wiki/Functional-Specification)
